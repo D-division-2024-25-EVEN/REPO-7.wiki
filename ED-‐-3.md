@@ -20,7 +20,3 @@ Cost | 6 | (-) | Datum | (-) | (+)
 Score(+) |   | 1 |   | 0 | 5
 Score (-) |   | 3 |   | 3 | 0
 Total |   | -12 |   | -20 | 33
-
-<!--EndFragment-->
-</body>
-</html>
