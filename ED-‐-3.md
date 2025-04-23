@@ -20,3 +20,8 @@ Cost | 6 | (-) | Datum | (-) | (+)
 Score(+) |   | 1 |   | 0 | 5
 Score (-) |   | 3 |   | 3 | 0
 Total |   | -12 |   | -20 | 33
+
+
+
+![image](https://github.com/user-attachments/assets/6d78038c-d1d1-4dba-a6ac-02b47dcc131d)
+
